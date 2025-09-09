@@ -15,7 +15,7 @@ Usage:
 
 ### Example
 ```
-$pascal -n 5 -r 15
+$ pascal -n 5 -r 15
                                                                            5
                                                                        5       5
                                                                   5       10       5
