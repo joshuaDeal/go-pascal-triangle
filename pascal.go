@@ -5,10 +5,12 @@ import (
 	"fmt"
 	"strconv"
 	"strings"
+	"os"
 )
 
 // Print a helpful message.
 func printHelp() {
+	fmt.Printf("Usage of %s:\n", os.Args[0])
 	fmt.Println("Generates a Pascal's Triangle based on a root number and number of rows.")
 	fmt.Println("Usage:")
 	flag.PrintDefaults()
